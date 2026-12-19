@@ -29,7 +29,13 @@ sidebar:
         level: 비즈니스 레벨 (JLPT 2급)
 
     interests:
-      - item: ""
+      - item: Agentic AI & Engineering
+        link:
+
+      - item: Infrastructure & Systems
+        link:
+
+      - item: Technology & Product Development
         link:
 
 career-profile:
