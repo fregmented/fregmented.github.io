@@ -55,13 +55,15 @@ education:
       details: |
 
 experiences:
-    - role: Forward Deployed Engineer
+    - role: Forward Deployed Engineer (FDE) / 프리랜서 개발자
       time: 2025. 06 - 현재
       company: 개인 프리랜서
       details: |
-        멀티 마크업 파서 및 렌더러 rWikiText를 개발하고 있습니다.
+        고객의 요구사항과 업무 환경을 직접 파악하고, 필요한 기능과 시스템을 실제로 사용할 수 있는 소프트웨어로 구현하고 있습니다. AI 기반 서비스 및 개인 소프트웨어 프로젝트의 기획과 설계도 진행하고 있습니다.
 
-          - MediaWiki 마크업, GitHub Flavored Markdown(GFM), HTML 간 상호 변환 기능 개발
+          - 오늘어땠어? (HowTodayIs): 질문 기반 일기 작성, AI를 활용한 기록 분석 및 전문가·기관 연계를 지원하는 서비스 기획 및 설계. 개인정보 보호와 분석 결과에 대한 접근 권한 체계 설계
+          - PDA (Personal Digital Affection): 인격과 장기 기억을 기반으로 사용자와 지속적으로 상호작용하는 개인 AI 컴패니언 시스템 기획 및 설계. LLM 연동, MCP 기반 외부 서비스 통합 및 자체 호스팅 아키텍처 설계
+          - rWikiText: MediaWiki 마크업, GitHub Flavored Markdown(GFM), HTML 간 상호 변환을 지원하는 멀티 마크업 파서 및 렌더러 개발
 
     - role: 소프트웨어 개발자 / 차장 / 소프트웨어 파트 리드
       time: 2023. 04 - 2025. 06
