@@ -7,243 +7,411 @@ published: true
 [Home](/)
 
 ## About Me
-애플리케이션 개발자입니다.  
-Kotlin을 주로 안드로이드 개발에 사용하고 Flutter로 크로스플랫폼 개발을 합니다.  
-그리고 서버사이즈 API를 파이썬으로 개발하고, ESP32와 STM32, AVR을 타겟으로 임베디드 애플리케이션을 개발합니다.  
 
-## My experience  
+현재 Forward Deployed Engineer(FDE)로서 고객이 필요로 하는 기능과 시스템을 실제로 사용할 수 있는 소프트웨어로 신속하게 구현하고 있습니다.
+
+고객의 업무 환경과 비즈니스 요구사항을 직접 파악하고, 해결해야 할 문제를 기술적으로 정의하여 적합한 기술과 아키텍처를 선정하고 개발합니다.
+
+임베디드 펌웨어부터 모바일·웹 애플리케이션, 백엔드 시스템, 데이터 처리 파이프라인 및 클라우드 인프라까지 소프트웨어 서비스 전 영역에 걸친 개발 경험을 보유하고 있습니다.
+
+핀테크 및 프롭테크 서비스에서 프로젝트 리드와 소프트웨어 파트 리드를 담당하며 서비스 설계, 개발, 배포 및 운영을 주도하였습니다. 특히 대용량 정형·비정형 데이터 처리, 외부 시스템 통합, 서비스 운영 자동화 및 인프라 비용 최적화 경험이 있습니다.
+
+특정 언어나 프레임워크에 종속되기보다는 해결해야 할 문제의 특성과 고객의 요구사항에 따라 적합한 기술을 선택합니다. 기술 자체보다 고객에게 필요한 결과물을 제공하고 실질적인 문제를 해결하는 것을 중요하게 생각합니다.
+
+## My Experience
+
+### Engineering Capabilities
+
+- **Forward Deployed Engineering:** 고객 요구사항 파악, 문제 정의, 기술 선정 및 고객의 업무에 필요한 소프트웨어 구현
+- **Full-Stack Development:** 모바일·웹 애플리케이션, REST API, 백오피스 및 데이터베이스 설계와 개발
+- **Data Engineering:** 외부 데이터 수집, 정규화, 대용량 정형·비정형 데이터 처리 및 검색 기능 개발
+- **System Integration:** 외부 ERP, 인증·결제 시스템, IoT 디바이스 및 센서 연동
+- **Cloud & DevOps:** AWS 기반 서비스 인프라 설계, 서버리스 및 컨테이너 환경 배포, CI/CD 구축, 운영 비용 최적화
+- **Embedded & IoT:** MCU 기반 펌웨어, 센서 드라이버, 디바이스 통신 및 원격 제어 시스템 개발
+- **Technical Leadership:** 요구사항 분석, 시스템 아키텍처 설계, 프로젝트 및 소프트웨어 개발 파트 리딩
+
 ### Languages
-- C(🌟🌟🌟⭐⭐): 상용 수준의 임베디드 애플리케이션을 개발할 수 있습니다.
-- C++(🌟🌟⭐⭐⭐): 임베디드 애플리케이션을 개발할때 C++도 같이 사용하며, 템플릿과 Boost에 대한 경험은 없습니다.
-- Java(🌟🌟🌟⭐⭐),Kotlin(🌟🌟🌟⭐⭐) : 엔드유저 및 서버사이드 애플리케이션을 프로토타이핑 할 수 있으며, 상용 수준의 안드로이드 애플리케이션을 개발할 수 있습니다.
-- Python(🌟🌟⭐⭐⭐): 서버 애플리케이션 및 오토메이션 스크립트, 유틸리티를 작성할 수 있습니다.
-- Go(🌟⭐⭐⭐⭐): 취미와 프로토타입 수준의 애플리케이션을 개발할 수 있습니다.
-- Dart(🌟🌟⭐⭐⭐): MVP수준에서 복잡한 애플리케이션과 상용수준에서 간단한 애플리케이션을 개발할 수 있습니다.  
+
+- **Kotlin / Java:** Spring Boot 기반 상용 백엔드 서비스 및 Android Native 애플리케이션을 설계하고 개발할 수 있습니다.
+- **Python:** Flask 기반 웹 서비스, REST API, 데이터 처리 프로그램, 자동화 스크립트 및 유틸리티를 개발할 수 있습니다.
+- **Dart:** Flutter 기반 상용 모바일·웹 애플리케이션과 크로스 플랫폼 기능을 개발할 수 있습니다.
+- **C / Embedded C:** MCU 기반 상용 임베디드 펌웨어, 센서 드라이버 및 통신 기능을 개발할 수 있습니다.
+- **C++:** 임베디드 애플리케이션 개발에 활용한 경험이 있습니다. 템플릿과 Boost 사용 경험은 없습니다.
+- **Go:** 개인 프로젝트 및 프로토타입 수준의 애플리케이션을 개발할 수 있습니다.
+
 ### Frameworks & Libraries
-- Android(🌟🌟🌟⭐⭐): 간단한 커스텀뷰와 커스텀 다이얼로그, 서비스 및 논-블로킹 작업을 개발할 수 있습니다.
-- RxAndroid(🌟🌟⭐⭐⭐): Observable을 만들고 예외처리 등을 할 수 있습니다.
-- Flutter(🌟🌟⭐⭐⭐): 커스텀위젯과 iOS 및 Android를 위한 Flutter plugin을 개발할 수 있습니다.
-- Flask(🌟🌟⭐⭐⭐): 서버사이드 렌더링 및 RESTful API 서버를 개발할 수 있습니다.
-- SQLAlchemy(🌟🌟⭐⭐⭐): DB를 모델링할 수 있으며, 복잡한 쿼리를 SQLAlchemy로 구현할 수 있습니다.
-- Terraform(🌟⭐⭐⭐⭐): 인프라스트럭쳐를 모델링하고 배포를 자동화 할 수 있습니다.  
-### Stacks
-- Communications
-  - Bluetooth
-  - TCP/IP
-  - HTTP/RESTful
-  - gRPC  
+
+- **Spring Framework / Spring Boot:** Kotlin 및 Java 기반 REST API, 백오피스, 사용자 관리 및 외부 시스템 연동 기능을 개발할 수 있습니다.
+- **QueryDSL / ORM:** 복잡한 데이터 조회, 데이터 모델링 및 정형·비정형 데이터 처리 기능을 구현한 경험이 있습니다.
+- **Flask / SQLAlchemy:** 서버사이드 렌더링, REST API, 데이터베이스 모델링 및 복잡한 쿼리를 구현할 수 있습니다.
+- **Django:** 기존 Django 기반 서비스 및 ORM을 분석하고 Flask와 SQLAlchemy 기반 시스템으로 마이그레이션한 경험이 있습니다.
+- **Android:** 커스텀 뷰, 다이얼로그, 서비스, 비동기 작업, Data Binding, 하드웨어 연동 및 생체인증 기능을 개발할 수 있습니다.
+- **RxAndroid / RxKotlin:** Reactive Programming 기반 데이터 처리, 통신 및 예외 처리 기능을 구현할 수 있습니다.
+- **Flutter:** 모바일·웹 애플리케이션, 커스텀 위젯, Android 및 iOS용 플러그인을 개발할 수 있습니다. Method Channel, Event Channel 및 Pigeon을 이용한 Native 연동 경험이 있습니다.
+- **Vue.js:** 실시간 데이터 시각화 대시보드 및 SPA 프론트엔드 개발 경험이 있습니다.
+
+### Technology Stacks
+
+- **Cloud & Infrastructure:** AWS ECS, Fargate, Lambda, RDS, S3, SQS, IoT Core, Firebase
+- **Database & Data Access:** PostgreSQL, Realm, SQLAlchemy, QueryDSL
+- **DevOps & Automation:** Git, GitHub Actions, Zappa, Terraform(기초)
+- **Communications:** Bluetooth Classic(SPP), BLE, NFC/NFC-V, Zigbee, TCP/IP, HTTP/REST, WebSocket, MQTT, gRPC, XML-RPC, Protocol Buffers
+- **Embedded Platforms:** ESP32(ESP-IDF), STM32, Nuvoton Cortex-M, NXP JN516x, AVR
+- **Security & Integration:** OAuth2, 생체인증, Secure Element, RSA, Firebase Authentication, 외부 본인인증 및 결제 시스템
 
 ## Patents
-> - 주파수 도약을 이용한 음원 저작권 보호 시스템(10-1636948-0000)
+
+- [주파수 도약을 이용한 음원 저작권 보호 시스템](https://patents.google.com/patent/KR101636948B1) (등록번호: 10-1636948-0000, 2016.06 등록)
+  - 음원 저작권 보호를 위한 이론 및 알고리즘 개발, 포렌식 마커 생성·삽입·복원 기능 구현
 
 ## My Projects
 
-### 개인 프로젝트  
-#### Car Account [Link](https://github.com/fregmented/CarAccount)
-##### 2020. 12 ~ WIP
-> 개인적으로 차계부를 작성하기 위해 개발하고 있는 애플리케이션입니다.  
-Android X를 적극적으로 이용하여, Constraint Layout, DataBinding, Room, Navigation 등을 이용하여 개발하였으며,  
-유가정보를 얻기 위해 오피넷의 API를 이용하기 위해 RxJava + Retrofit2를 이용한 RestAPI client를 작성하였습니다.  
-유료 API가 아닌 관계로 특정 주유소의 가격정보를 얻어오지는 못하지만, 현재 위치의 시도/시군구별 평균유가를 현시하고 비교할 수 있도록 구성하였습니다.  
-기본적으로 주유기록, 정비기록, 용품구매기록, 법정비용, 보험료를 저장하며, 각 항목별 및 합간 월/연도별 평균 비용을 확인할 수 있고, 최근 주유기록을 통해 연비를 계산할 수 있는 기능을 포함하고 있습니다.  
+---
 
-#### Lotto [Link](https://github.com/fregmented/2019PortfolioAndroid)
-##### 2019. 07 ~ 2019. 07
+### 개인 프리랜서 (Forward Deployed Engineer / 소프트웨어 개발자) | 2025.06 ~ 현재
 
-> 기술 시연용으로 개발한 앱으로, 기존 로또 번호를 조회하고 새로운 로또 번호를 만들어 기 회차의 로또 번호와 비교하는 앱으로 대략 3일의 시간동안 구현한 것입니다.  
-로또 번호를 조회하기 위해 okhttp3와 retrofit을 이용하였고, RxJAVA를 사용하려 했으나 RESTful한 API가 아닌 관계로 커스텀 이벤트버스를 구현하여 RxJAVA를 활용하였습니다.  
-또한 GSON을 이용한 DTO를 구현하여 native Kotlin data class를 이용할 수 있도록 하였습니다.  
-로또번호를 저장하기 위해 Realm 데이터베이스를 이용하였습니다.  
-UI면에서는 DataBinding과 RecyclerView를 이용하여 코드의 간략화를 꾀하였고, 본인이 이해한 MVVM 아키텍처를 최대한 구현하기 위해 노력하였습니다.  
-UX적인 면에서는 Navigation 라이브러리를 사용하여 자연스러운 화면 이동을 꽤하면서 Fragment 관리의 어려움을 최소하하였습니다.
+현재 FDE로서 고객이 필요로 하는 소프트웨어를 직접 개발하고 있습니다. 고객의 요구사항을 구체적인 기술 과제로 정의하고, 필요한 기능을 실제로 활용할 수 있는 형태로 구현하는 업무를 수행합니다.
+
+#### Forward Deployed Engineering
+
+- 고객의 업무 환경 및 요구사항 파악
+- 해결해야 할 문제의 기술적 정의 및 적합한 기술 스택 선정
+- 고객에게 필요한 기능과 시스템의 신속한 설계 및 구현
+
+#### rWikiText 개발
+
+멀티 마크업 파서 및 렌더러 개발 프로젝트입니다.
+
+- MediaWiki 마크업, GitHub Flavored Markdown(GFM), HTML 간 상호 변환 기능 개발
 
 ---
 
-### 컬처캠프(프리랜서 개발자) 2020. 01 ~ 현재  
-#### Feet Guider 기능 추가 개발 [Play Store](https://play.google.com/store/apps/details?id=com.feetguider)
-##### 2020. 06 ~ 2020. 06
-<img src="/assets/images/detailed_cv/FeetGuider_1.jpeg" width=180 alt="FeetGuider"> <img src="/assets/images/detailed_cv/FeetGuider_2.jpeg" width=180 alt="FeetGuider"> <img src="/assets/images/detailed_cv/FeetGuider_3.jpeg" width=180 alt="FeetGuider">  
+### 마스 (소프트웨어 개발자 / 차장 / 소프트웨어 파트 리드) | 2023.04 ~ 2025.06
 
-> 이전에 참여하였던 웨어러블 헬스케어 장비의 안드로이드/iOS 애플리케이션 기능 추가 및 호환성 개선작업  
-레거시 Social login SDK 를 Firebase Auth로 마이그레이션  
-Nordic DFU 라이브러리 마이그레이션  
-Nordic DFU 에러 수정   
-Android support 라이브러리 AndroidX로 마이그레이션  
-기타 버전 호환성 개선  
-발주처 - (주)비엠시스  
+#### Loan4U 개발 및 운영
 
-#### 공기청정기 AWS IoT Core 라이브러리 개발
-##### 2020. 06 ~ 2020. 06
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">
+**기간:** 2023.04 ~ 2025.06  
+**역할:** 소프트웨어 파트 리드
 
-> ESP-IDF 환경에서 공통적으로 활용할 수 있는 통신 라이브러리 개발.
-WiFi provisioning 관리
-AWS IoT core 접속 및 데이터 송수신
-Protobuf를 이용한 데이터 모델링
-발주처 - (주)벤투스솔루션  
+주택 권리분석 및 대출 중개 플랫폼 Loan4U의 소프트웨어 파트 리드로서 서비스 분석, 프론트엔드·백엔드 설계 및 개발을 주도하였습니다.
 
-#### 공기청정기 관리 애플리케이션 개발
-##### 2020. 04 ~ 2020.06
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
+**주요 개발 업무**
 
-> 공기청정기 관리를 위한 애플리케이션 개발  
-Flutter를 이용한 멀티플랫폼 구현  
-Firebase를 이용한 푸쉬메세지 핸들링  
-발주처 - (주)벤투스솔루션  
+- Spring Boot, Kotlin, Java 및 AWS ECS 기반 API 서버와 백오피스 개발
+- 자연어 입력을 기반으로 건축물의 호실을 검색하는 기능 개발
+- QueryDSL 및 ORM 기반 건축물대장, 등기부등본 등 대용량 정형·비정형 데이터의 주기적 수집 및 처리
+- OAuth2, NICE ID, Hyphen Pay 등 외부 인증·결제 시스템 통합 및 보안 프로세스 개선
+- Flutter 기반 모바일·웹 애플리케이션 개발
+- Flutter Web의 캔버스 프레임 버퍼 문제로 PDF 문서의 일부만 표시되는 렌더링 문제 수정
+- 서비스 인프라 설계 및 운영 비용 최적화
 
-#### 공기청정기 관리 서버 개발
-##### 2020. 02 ~ 2020. 04
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
+**주요 성과**
 
-> 공기청정기 관리 및 모니터링을 위한 서버 및 인프라 구축  
-AWS(Lambda, IoT Core, RDS, SQS)를 이용한 서버리스 서비스 구축  
-Python(Flask, SQL-Alchemy)를 이용한 REST API 서버 개발  
-Zappa를 이용한 리소스 매니지먼트
-Vue를 이용한 SPA 프론트엔드 개발  
-발주처 - (주)벤투스솔루션  
+- 자연어 기반 호실 검색 성공률 95% 이상 달성
+- 사용자 인증 과정 개선을 통해 월간 자연 유입률 30% 증가
+- 인프라 관리 비용 50% 절감
+- 2025년 상반기 서비스 다운타임 1시간 이내 유지
+
+**기술 스택:** Kotlin, Java, Spring Boot, QueryDSL, Flutter, AWS ECS, OAuth2, NICE ID, Hyphen Pay
+
+---
+
+### 이지테크핀 (소프트웨어 개발자 / 차장 / 프로젝트 리드) | 2021.11 ~ 2023.01
+
+#### KIWI 로보어드바이저 서비스 개발 및 운영
+
+**기간:** 2021.11 ~ 2023.01  
+**역할:** 프로젝트 리드
+
+투자자문 및 로보어드바이저 서비스 KIWI의 프로젝트 리드로서 서비스 전반의 기능 설계, 모바일 애플리케이션, 백엔드, 백오피스 개발 및 운영을 주도하였습니다.
+
+**주요 개발 업무**
+
+- Spring Boot, Kotlin, PostgreSQL 기반 백엔드 API 서버 및 사용자 관리 기능 개발
+- 민감정보 암호화 기능 개발
+- Flutter 기반 UI 및 Android Native 기반 비즈니스 로직 개발
+- 생체인증과 Secure Element 접근을 통한 암복호화 모듈 개발 및 민감정보 입력 자동화
+- Flutter-Native 인터페이스를 Pigeon 기반으로 마이그레이션하여 코드 일관성 및 유지보수성 개선
+- AWS ECS/Fargate 및 GitHub Actions 기반 자동 배포 시스템 구축
+
+**주요 성과**
+
+- 앱 1.0 안정 버전 출시 후 3개월간 사용자 400% 증가
+- 백엔드 서버 관리 비용 80% 절감
+- 백엔드 업타임 100% 달성
+
+**기술 스택:** Kotlin, Spring Boot, PostgreSQL, Flutter, Android Native, Pigeon, AWS ECS/Fargate, GitHub Actions
+
+---
+
+### 컬처캠프 (개인사업자 / 프리랜서 개발자) | 2020.01 ~ 2021.12
+
+고객사의 요구사항에 따라 모바일 애플리케이션, IoT 디바이스 관리 서버, 웹 대시보드 및 외부 시스템 연동 기능을 개발하였습니다.
+
+#### NFC 및 BLE를 이용한 센서 리딩 애플리케이션 개발
+
+**기간:** 2021.07 ~ 2021.12
+
+- NFC-V 및 BLE 통신 기능을 Native로 구현
+- Flutter Method Channel 및 Event Channel을 이용한 Native 통신 모듈 연동
+- 안정적인 센서 데이터 수집 및 실시간 처리 기능 구현
+
+#### SBPMS 서비스 개발
+
+**기간:** 2021.09 ~ 2021.11
+
+부스터 펌프와 통신하여 원격으로 모니터링하고 제어할 수 있는 시스템을 개발하였습니다.
+
+- Flask 기반 API 및 웹 애플리케이션 서버 개발
+- 사용자, 모뎀 및 펌프 제어 기능 구현
+- AWS IoT Core Actions를 이용한 데이터 수집 및 제어 처리
+
+#### 우미건설 스마트린 백엔드 개발
+
+**기간:** 2021.01 ~ 2021.07
+
+- 외부 ERP 데이터 연동 및 정규화
+- 서비스 데이터 CRUD 기능 개발
+- 리포트 생성 기능 개발
+
+#### Feet Guider 기능 추가 개발 ([Play Store](https://play.google.com/store/apps/details?id=com.feetguider))
+
+**기간:** 2020.06 ~ 2020.06
+
+<img src="/assets/images/detailed_cv/FeetGuider_1.jpeg" width="180" alt="Feet Guider"> <img src="/assets/images/detailed_cv/FeetGuider_2.jpeg" width="180" alt="Feet Guider"> <img src="/assets/images/detailed_cv/FeetGuider_3.jpeg" width="180" alt="Feet Guider">
+
+기존에 개발에 참여했던 웨어러블 헬스케어 장비의 Android 및 iOS 애플리케이션 기능 추가 및 호환성 개선 작업을 수행하였습니다.
+
+- 레거시 소셜 로그인 SDK를 Firebase Authentication으로 마이그레이션
+- Nordic DFU 라이브러리 마이그레이션 및 오류 수정
+- Android Support Library를 AndroidX로 마이그레이션
+- 기타 버전 호환성 개선
+
+**발주처:** (주)비엠시스
+
+#### Latus 공기청정기 서비스 개발
+
+**기간:** 2020.02 ~ 2020.06
+
+공기청정기의 디바이스 통신 라이브러리, 관리 애플리케이션, 관리 서버 및 실시간 모니터링 대시보드를 개발하였습니다.
+
+**AWS IoT Core 통신 라이브러리 개발 (2020.06)**
+
+- ESP-IDF 환경에서 공통으로 활용할 수 있는 통신 라이브러리 개발
+- Wi-Fi Provisioning 관리
+- AWS IoT Core 접속 및 데이터 송수신 기능 구현
+- Protocol Buffers 기반 데이터 모델링
+
+**공기청정기 관리 애플리케이션 개발 (2020.04 ~ 2020.06)**
+
+- Flutter 기반 크로스 플랫폼 애플리케이션 개발
+- 센서 데이터 수집 및 디바이스 제어 기능 구현
+- Firebase 기반 푸시 메시지 처리
+
+**공기청정기 관리 서버 개발 (2020.02 ~ 2020.04)**
+
+- AWS Lambda, IoT Core, RDS, SQS를 이용한 서버리스 서비스 구축
+- Flask 및 SQLAlchemy 기반 REST API 서버 개발
+- Zappa 기반 AWS Lambda 배포 및 리소스 관리
+- Vue.js 기반 실시간 데이터 시각화 대시보드 개발 및 AWS S3 배포
+
+**발주처:** (주)벤투스솔루션
 
 #### 철도장비 모바일 모니터링 앱 개발
-##### 2020. 01 ~ 2020. 02
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
 
-> 철도장비 모니터링을 위한 블루투스 SPP 통신을 하는 안드로이드 애플리케이션 개발.  
-Kotlin으로 개발  
-SPP 통신에 Rx적용  
-Android Databinding 적용  
-MPAndroidChart를 이용한 바그래프 플로팅  
-realm을 이용한 데이터 저장  
-발주처 - 유진기공산업 (주)  
+**기간:** 2020.01 ~ 2020.02
+
+철도장비 모니터링을 위한 Bluetooth 기반 Android 애플리케이션을 개발하였습니다.
+
+- Kotlin 기반 애플리케이션 개발
+- Bluetooth SPP 통신 및 Rx 기반 데이터 처리
+- Android Data Binding 적용
+- MPAndroidChart를 이용한 실시간 센서 데이터 및 막대그래프 시각화
+- Realm 기반 데이터 저장
+
+**발주처:** 유진기공산업 (주)
 
 ---
 
-### 피앤씨테크놀로지주식회사(개발자) 2019. 08 ~ 2019. 12  
-#### 파프리카 API서버 리뉴얼
-##### 2019. 10 ~ 2019. 12
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
+### 피앤씨테크놀로지주식회사 (소프트웨어 개발자 / 계약직) | 2019.08 ~ 2019.12
 
-> Flask와 zappa를 이용하여 REST API server 개발.  
-SQLAlchemy를 이용하여 Django orm으로 작성된 레거시 DB ORM을 재구현.  
-zappa를 이용하여 aws lambda에 서버 배포  
+#### 파프리카 API 서버 리뉴얼
+
+**기간:** 2019.10 ~ 2019.12
+
+- 차량용 엘리베이터 제어기 관리 서버의 기존 Django 기반 시스템을 Flask 기반으로 마이그레이션하고 기능 고도화
+- 레거시 Django ORM 분석, 데이터베이스 리모델링 및 SQLAlchemy 기반 ORM 재구현
+- Flask 기반 REST API 서버 개발
+- Zappa를 이용한 AWS Lambda 배포 및 서버리스 인프라 설계
 
 #### 주차타워 관리자용 태블릿 애플리케이션 개발
-##### 2019. 10 ~ 2019. 12
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
 
-> 주차타워 관리자를 위한 안드로이드 태블릿 애플리케이션 개발  
-OKHTTP + Retrofit을 이용해 REST API client interface 구현  
-RxKotlin+RxAndroid를 이용한 Reactive REST API client 사용  
-Android DataBinding을 이용한 MVVM 디자인패턴 사용  
+**기간:** 2019.10 ~ 2019.12
+
+- 주차타워 관리자를 위한 Android 태블릿 애플리케이션 개발
+- OkHttp 및 Retrofit 기반 REST API 클라이언트 인터페이스 구현
+- RxKotlin 및 RxAndroid 기반 Reactive REST API 클라이언트 적용
+- Android Data Binding을 이용한 MVVM 아키텍처 적용
 
 ---
 
-### 참솔루션(프리랜서 개발자) 2018. 08 ~ 2019. 07  
-#### 가스 센서 컨트롤 보드 펌웨어 개발
-##### 2019. 04~ 2019. 06
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
+### 참솔루션 (프리랜서 펌웨어 개발자) | 2018.08 ~ 2019.07
 
-> STM32F0(CortexM0/4kByte SRAM)을 이용하여 고객사 자체 개발 센서 제어 보드 펌웨어 개발  
-I2C 가스센서 제어 및 데이터 취득 펌웨어 개발.  
-캐릭터 LCD에 센서 값(실시간, 저장값) 표시 및 EEPROM에 저장.  
-UART통신을 이용하여 센서 제어 데이터 및 센서 검출 값 송수신.  
-발주처 - (주) 와이즈산전  
+산업용 소형 센서 보드의 회로 시제품 및 제품 펌웨어를 설계하고 구현하였습니다.
+
+#### 가스 센서 컨트롤 보드 펌웨어 개발
+
+**기간:** 2019.04 ~ 2019.06
+
+- STM32F0(Cortex-M0, 4 KB SRAM) 기반 고객사 자체 개발 센서 제어 보드 펌웨어 개발
+- I2C 기반 가스 센서 제어 및 데이터 취득 기능 구현
+- 문자 LCD를 이용한 실시간 및 저장 센서 값 표시, EEPROM 기반 데이터 저장
+- UART 기반 센서 제어 데이터 및 검출 값 송수신 기능 구현
+
+**발주처:** (주)와이즈산전
 
 #### 화학약품 제어 센서 컨트롤 보드 펌웨어 개발
-##### 2018. 12 ~ 2019. 01
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
 
-> nuvoton NANO100(CortexM0/8kByte SRAM)을 이용하여 고객사 자체 개발 센서 제어 보드 펌웨어 개발  
-DAC, ADC 및 PWM을 이용한 센서 컨트롤보드 펌웨어 개발.  
-I2C, UART Peripheral 모드 디바이스  
-발주처 - (주) 와이즈산전  
+**기간:** 2018.12 ~ 2019.01
+
+- Nuvoton NANO100(Cortex-M0, 8 KB SRAM) 기반 고객사 자체 개발 센서 제어 보드 펌웨어 개발
+- DAC, ADC 및 PWM 기반 센서 제어 기능 구현
+- I2C 및 UART Peripheral 모드 통신 기능 구현
+
+**발주처:** (주)와이즈산전
 
 #### AirFeel 펌웨어 개발
-##### 2018. 08 ~ 2018. 12
-<img src="/assets/images/detailed_cv/airfeel.jpg" width=180 alt="No image available">  
 
-> ESP32를 이용하여 먼지, 온/습도, TVOCs/eCO2, CO2 센서 드라이버 개발.  
-PMSx003 먼지센서, 온/습도 센서, TVOCs센서 및 CO2센서 사용.  
-128*64 Mono OLED 및 320*240 Color LCD를 이용하여 화면 표시(LittlevGL 사용)  
-현재 LG전자 및 영등포구 시설물에서 운용중  
-발주처 - (주)시대의영웅  
+**기간:** 2018.08 ~ 2018.12
 
----
+<img src="/assets/images/detailed_cv/airfeel.jpg" width="180" alt="AirFeel 환경감시장비">
 
-### 주식회사고퀄(애플리케이션 개발자) 2017. 02 ~ 2018. 08  
-#### GOQUAL IoT Platform SDK 개발(Dropped)
-##### 2018. 04 ~ 2018. 08
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
+- ESP32 기반 환경감시장비 펌웨어 및 먼지, 온·습도, TVOC/eCO2, CO2 센서 드라이버 개발
+- PMSx003 먼지 센서 및 각종 환경 센서 연동
+- LittlevGL을 이용한 128×64 모노크롬 OLED 및 320×240 컬러 LCD 화면 구현
+- 개발 제품의 LG전자 및 영등포구 시설물 운용 사례 보유
 
-> Kotlin을 이용하여 IoT Platform 커넥션을 위한 SDK 개발
-RSA 암호화를 이용한 보안강화 및 HTTP request를 위한 다이나믹 result model 작성  
-
-#### GLS시리즈 Zigbee 스위치 펌웨어 개발
-##### 2017. 04 ~ 2017. 11
-<img src="/assets/images/detailed_cv/gls_zb.png" width=180 alt="Goqual GLS ZB series wall switch">  
-
-> NXP JN516x 환경에서 Zigbee Pro HA1.2 스택을 이용한 스마트 조명 스위치 개발  
-코맥스 및 Hejhome 브랜드로 출시 및 판매중  
-
-#### 10k 안드로이드 애플리케이션 개발
-##### 2017. 02 ~ 2017. 04
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
-
-> 기 개발제품 제어 애플리케이션 리팩토링  
-WebSocket과 MQTT, TCP Socket을 이용하여 스마트 스위치 제어  
-DataBinding과 Rx를 이용한 동적인 UI 로딩 구현   
+**발주처:** (주)시대의영웅
 
 ---
 
-### (주) 에스씨웍스(프리랜서 개발자) 2015. 05 ~ 2016. 10  
-#### Iot 디바이스와 연동한 실시간 위치추적 솔루션(Dropped)
-##### 2015. 11 ~ 2016. 10
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
+### 주식회사 고퀄 (GOQUAL) (소프트웨어 개발자) | 2017.02 ~ 2018.08
 
-> Flask를 이용한 웹서버 및 웹 프론트엔드 개발  
-IoT디바이스에서 보내는 TCP 패킷을 파싱하여 RESTful API 포워드 하는 TCP Socket 서버 제작  
-Google Firebase Cloud Messaging을 이용하여 사용자에게 이벤트 Notify  
-Highchart를 이용한 이벤트 및 사용 현황 현시  
-발주처 - (주)씨엔테크  
+#### GOQUAL IoT Platform SDK 개발 (Dropped)
 
-#### Feet Guider 안드로이드 앱 개발 [Play Store](https://play.google.com/store/apps/details?id=com.feetguider)
-##### 2015. 07 ~ 2015. 11
-<img src="/assets/images/detailed_cv/FeetGuider_1.jpeg" width=180 alt="FeetGuider"> <img src="/assets/images/detailed_cv/FeetGuider_2.jpeg" width=180 alt="FeetGuider"> <img src="/assets/images/detailed_cv/FeetGuider_3.jpeg" width=180 alt="FeetGuider">  
+**기간:** 2018.04 ~ 2018.08
 
-> Realm을 이용하여 걸음 및 이동거리, 운동 현황 등을 저장  
-aChartEngine을 이용해 주간, 연간 운동 현황 현시
-서버에 데이터를 업로드 하여 경쟁기능 구현  
-Google+및 Facebook 공유기능 구현  
-발주처 - (주)비엠시스  
+- Kotlin 기반 IoT 플랫폼 연동 SDK 개발
+- RSA 암호화를 이용한 보안 강화
+- HTTP 요청에 대한 동적 응답 모델 구현
+
+#### GLS 시리즈 Zigbee 스위치 펌웨어 개발
+
+**기간:** 2017.04 ~ 2017.11
+
+<img src="/assets/images/detailed_cv/gls_zb.png" width="180" alt="GOQUAL GLS ZB series wall switch">
+
+- NXP JN516x MCU 및 Zigbee PRO HA 1.2 스택 기반 스마트 조명 스위치 펌웨어 개발
+- 제품 납품 및 생산 도구 개발
+- 코맥스 및 Hejhome 브랜드 제품 출시 경험
+
+#### 10k Android 애플리케이션 개발
+
+**기간:** 2017.02 ~ 2017.04
+
+- 기존 스마트홈 제품 제어 애플리케이션 리팩토링 및 아키텍처 개선
+- WebSocket, MQTT 및 TCP Socket 기반 스마트 스위치 제어 기능 구현
+- Data Binding 및 Rx 기반 동적 UI 로딩 구현
+- 실시간 데이터 송수신 및 디바이스 제어 기능 강화
+
+---
+
+### (주)에스씨웍스 (프리랜서 개발자) | 2015.05 ~ 2016.10
+
+#### IoT 디바이스 연동 실시간 위치 추적 솔루션 (Dropped)
+
+**기간:** 2015.11 ~ 2016.10
+
+- Flask 기반 웹 서버 및 웹 프론트엔드 개발
+- IoT 디바이스에서 전송하는 TCP 패킷을 파싱하여 REST API로 전달하는 TCP Socket 서버 개발
+- Firebase Cloud Messaging을 이용한 사용자 이벤트 알림 구현
+- Highcharts 기반 이벤트 및 사용 현황 시각화
+
+**발주처:** (주)씨엔테크
+
+#### Feet Guider Android 앱 개발 ([Play Store](https://play.google.com/store/apps/details?id=com.feetguider))
+
+**기간:** 2015.07 ~ 2015.11
+
+<img src="/assets/images/detailed_cv/FeetGuider_1.jpeg" width="180" alt="Feet Guider"> <img src="/assets/images/detailed_cv/FeetGuider_2.jpeg" width="180" alt="Feet Guider"> <img src="/assets/images/detailed_cv/FeetGuider_3.jpeg" width="180" alt="Feet Guider">
+
+- Realm 기반 걸음 수, 이동거리 및 운동 현황 데이터 저장
+- aChartEngine 기반 주간·연간 운동 현황 시각화
+- 서버 데이터 업로드 및 사용자 간 경쟁 기능 구현
+- Google+ 및 Facebook 공유 기능 구현
+
+**발주처:** (주)비엠시스
 
 #### 중소기업 지원정보 애플리케이션 개발
-##### 2015. 05 ~ 2015. 06
-<img src="/assets/images/detailed_cv/SUGARAIN_1.jpeg" width=180 alt="FeetGuider"> <img src="/assets/images/detailed_cv/SUGARAIN_2.jpeg" width=180 alt="FeetGuider"> <img src="/assets/images/detailed_cv/SUGARAIN_3.jpeg" width=180 alt="FeetGuider">  
 
-> XMLRPC를 이용하여 서버와 동기화  
-Realm을 이용하여 데이터 저장 및 현시  
-실시간으로 타겟 서버에서 HTML을 받아와 파싱하여 앱에 표시  
-발주처 - (주)플랜아이  
+**기간:** 2015.05 ~ 2015.06
 
-### 에스씨웍스(개발자) 2014. 10 ~ 2015. 04  
+<img src="/assets/images/detailed_cv/SUGARAIN_1.jpeg" width="180" alt="중소기업 지원정보 앱"> <img src="/assets/images/detailed_cv/SUGARAIN_2.jpeg" width="180" alt="중소기업 지원정보 앱"> <img src="/assets/images/detailed_cv/SUGARAIN_3.jpeg" width="180" alt="중소기업 지원정보 앱">
+
+- XML-RPC 기반 서버 데이터 동기화
+- Realm 기반 데이터 저장 및 표시
+- 대상 서버에서 HTML을 실시간으로 수집하고 파싱하여 애플리케이션에 표시
+
+**발주처:** (주)플랜아이
+
+---
+
+### 에스씨웍스 (소프트웨어 개발자) | 2014.10 ~ 2015.04
+
 #### 주파수 도약을 이용한 음원 저작권 보호 시스템
-##### 2015. 02 ~ 2015. 04
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
 
-> 특허등록(10-1636948-0000)  
-음원 분석 및 데이터 밀도 측정 DSP 개발  
-포렌식 마커 생성 및 처리 인터페이스 제작  
-포렌식 마커 삽입 및 복원 DSP 개발  
+**기간:** 2015.02 ~ 2015.04
 
-#### 음원 스트리밍 서비스 개발(Dropped)
-##### 2014. 12 ~ 2015. 04
-<img src="/assets/images/detailed_cv/no_images.png" width=180 alt="No image available">  
+- 음원 저작권 보호 시스템 이론 및 알고리즘 개발
+- 음원 분석 및 데이터 밀도 측정을 위한 DSP 개발
+- 포렌식 마커 생성 및 처리 인터페이스 개발
+- 포렌식 마커 삽입 및 복원을 위한 DSP 개발
+- 특허등록(10-1636948-0000, 2016.06)
 
-> 서버에서 음원을 스트리밍 받는 안드로이드 MediaPlayer wrapper 개발  
-네트워크 상황에 따라 적응하여 트랜스코딩하는 스트리밍 서버 개발  
-음원 보호 시스템 개발 및 적용  
+#### 음원 스트리밍 서비스 개발 (Dropped)
+
+**기간:** 2014.12 ~ 2015.04
+
+- 서버 음원 스트리밍을 위한 Android MediaPlayer Wrapper 개발
+- 네트워크 상황에 따라 적응형 트랜스코딩을 수행하는 스트리밍 서버 개발
+- 음원 보호 시스템 개발 및 적용
 
 #### 대여관리 시스템 개발
-##### 2014. 10 ~ 2014. 12
-<img src="/assets/images/detailed_cv/CHARGEBOX.jpeg" width=180 alt="CHARGEBOX">  
 
-> 바코드를 이용해 대여 및 반납 관리 안드로이드 앱/서버 제작  
-위치정보를 이용하여 사용자 맞춤형 광고 알고리즘 개발  
+**기간:** 2014.10 ~ 2014.12
+
+<img src="/assets/images/detailed_cv/CHARGEBOX.jpeg" width="180" alt="CHARGEBOX 대여관리 시스템">
+
+- 바코드 기반 대여 및 반납 관리 Android 애플리케이션과 서버 개발
+- 위치정보 기반 사용자 맞춤형 광고 알고리즘 개발
+
+---
+
+## Education
+
+- **한국방송통신대학교** — 이학사(컴퓨터과학 전공) (2020.09 ~ 2025.02)
+- **충남대학교** — 3학년 수료(컴퓨터공학 전공) (2010.03 ~ 2018.05)
+
+## Certifications
+
+- 정보처리기사 (2019.08)
+- 전자기기기능사
+- 일본어능력시험(JLPT) 2급 (2009.12.01)
+
+## Languages
+
+- 한국어: 모국어
+- 일본어: 비즈니스 레벨 (JLPT 2급)
+- 영어: 일상 회화
+
+[Home](/)
